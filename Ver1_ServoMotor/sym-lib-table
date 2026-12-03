@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "CustomMCU") (type "KiCad") (uri "/home/jeriel/Documents/PCB_Design/KiCad/Project1_ServoMotor") (options "") (descr ""))
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ServoMotorDriver") (type "") (uri "/home/jeriel/Documents/PCB_Design/KiCad/Project1_ServoMotor") (options "") (descr ""))
+)

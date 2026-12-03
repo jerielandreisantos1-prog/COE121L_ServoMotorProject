@@ -1,0 +1,66 @@
+** Drc report for Project1_ServoMotor.kicad_pcb **
+** Created on 2026-12-02T21:56:12 **
+** Report includes: Errors, Warnings **
+
+** Found 3 DRC violations **
+[invalid_outline]: Board has malformed outline (no edges found on Edge.Cuts layer)
+    Local override; error
+    @(0.0000 mm, 0.0000 mm): PCB
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(76.7150 mm, 164.3100 mm): Track [Net-(D1-A)] on Front, length 0.0283 mm
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+
+** Found 10 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 138.9200 mm): PTH pad 7 [Net-(J6-Pin_2)] of U1
+    @(74.0000 mm, 139.2500 mm): PTH pad 2 [Net-(J6-Pin_2)] of C2
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(78.9200 mm, 149.2000 mm): Track [Net-(J6-Pin_2)] on Front, length 7.3539 mm
+    @(76.5000 mm, 138.9200 mm): PTH pad 7 [Net-(J6-Pin_2)] of U1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(88.8000 mm, 127.8000 mm): Track [Net-(J6-Pin_2)] on Front, length 0.7778 mm
+    @(87.0000 mm, 144.0000 mm): Track [Net-(J6-Pin_2)] on Front, length 2.8800 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5000 mm, 132.2000 mm): PTH pad 1 [/VBAT] of F1
+    @(105.3000 mm, 127.8000 mm): Track [/VBAT] on Front, length 3.8000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.0000 mm, 96.5000 mm): PTH pad 1 [/VBAT] of C8
+    @(116.0000 mm, 104.5000 mm): Track [/VBAT] on Front, length 9.1924 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.6250 mm, 117.0000 mm): Track [Net-(J1-Pin_2)] on Front, length 0.1250 mm
+    @(111.0000 mm, 114.0000 mm): PTH pad 1 [Net-(J1-Pin_2)] of C9
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(61.5000 mm, 70.0000 mm): Rectangle [Net-(D1-A)] on Front
+    @(65.6900 mm, 162.1900 mm): Track [Net-(D1-A)] on Front, length 3.2668 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.7150 mm, 164.3100 mm): Track [Net-(D1-A)] on Front, length 0.0283 mm
+    @(68.0000 mm, 164.5000 mm): Track [Net-(D1-A)] on Front, length 2.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5000 mm, 150.0000 mm): PTH pad 2 [Net-(J5-Pin_1)] of F1
+    @(106.5000 mm, 150.0000 mm): Track [Net-(J5-Pin_1)] on Front, length 4.2426 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(76.5000 mm, 124.0000 mm): Track [Net-(U1-~{RESET}/PC6)] on Front, length 8.1317 mm
+    @(70.7500 mm, 136.2500 mm): PTH pad 1 [Net-(U1-~{RESET}/PC6)] of SW1
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
